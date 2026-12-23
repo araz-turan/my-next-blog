@@ -8,7 +8,7 @@ export default function DislikeButton() {
   return (
     <button
       onClick={() => setDislikes(dislikes + 1)}
-      className='mt-6 rounded border px-4 py-2 hover:bg-gray-100 ml-5'
+      className='mt-6 rounded border px-4 py-2 hover:border-accent ml-5'
     >
       👎 {dislikes}
     </button>

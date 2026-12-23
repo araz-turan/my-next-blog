@@ -5,34 +5,33 @@ import {logout} from '@/app/login/actions';
 export default async function Navbar() {
   const admin = await isAdmin();
   return (
-    <nav className='border-b'>
-      <div className='max-w-2xl mx-auto p-4 flex gap-6'>
-        <Link href='/' className='font-bold'>
-          My Blog
+    <header>
+      <nav className='max-w-2xl mx-auto px-6 py-4 flex flex-wrap gap-6'>
+        <Link href='/' className='mr-auto font-display text-2xl uppercase'>
+          My Blog<span className='text-accent'>.</span>
         </Link>
-        <Link href='/about' className='text-gray-600 hover:text-black'>
-          About
-        </Link>
-        <Link href='/blog' className='text-gray-600 hover:text-black'>
+        <Link href='/blog' className='self-center hover:text-accent'>
           Blog
         </Link>
+        <Link href='/about' className='self-center hover:text-accent'>
+          About
+        </Link>
         {admin && (
-          <Link href='/blog/new' className='text-gray-600 hover:text-black'>
+          <Link href='/blog/new' className='self-center hover:text-accent'>
             New Post
           </Link>
         )}
-        <div className='ml-auto'>
-          {admin ? (
-            <form action={logout}>
-              <button className='text-gray-600 hover:text-black'>Logout</button>
-            </form>
-          ) : (
-            <Link href='/login' className='text-gray-600 hover:text-black'>
-              Login
-            </Link>
-          )}
-        </div>
-      </div>
-    </nav>
+        {admin ? (
+          <form action={logout} className='self-center'>
+            <button className='text-muted hover:text-accent'>Logout</button>
+          </form>
+        ) : (
+          <Link href='/login' className='self-center text-muted hover:text-accent'>
+            Login
+          </Link>
+        )}
+      </nav>
+      <div className='kerb' />
+    </header>
   );
 }

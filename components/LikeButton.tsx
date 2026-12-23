@@ -8,7 +8,7 @@ export default function LikeButton() {
   return (
     <button
       onClick={() => setLikes(likes + 1)}
-      className='mt-6 rounded border px-4 py-2 hover:bg-gray-100'
+      className='mt-6 rounded border px-4 py-2 hover:border-accent'
     >
       ❤️ {likes}
     </button>

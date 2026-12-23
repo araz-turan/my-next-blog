@@ -23,13 +23,13 @@ export default async function PostPage({
   const admin = await isAdmin();
 
   return (
-    <main className='max-w-2xl mx-auto p-8'>
-      <h1 className='text-4xl font-bold'>{post.title}</h1>
+    <main className='max-w-2xl mx-auto px-6 py-12'>
+      <h1 className='font-display text-5xl'>{post.title}</h1>
       {admin && (
         <div className='mt-4 flex items-center gap-3'>
           <Link
             href={`/blog/${post.slug}/edit`}
-            className='rounded border px-3 py-1 hover:bg-gray-100'
+            className='rounded border px-3 py-1 hover:border-accent'
           >
             Edit
           </Link>
@@ -38,7 +38,7 @@ export default async function PostPage({
           </form>
         </div>
       )}
-      <p className='mt-6 text-gray-800'>{post.content}</p>
+      <p className='mt-6 whitespace-pre-line text-lg leading-8'>{post.content}</p>
       <LikeButton />
       <DislikeButton />
 
