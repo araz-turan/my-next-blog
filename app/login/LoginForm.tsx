@@ -13,13 +13,13 @@ export default function LoginForm() {
         name='password'
         placeholder='Password'
         required
-        className='w-full rounded border p-2'
+        className='w-full rounded border border-line p-2'
       />
       {state?.error && <p className='text-red-600'>{state.error}</p>}
       <button
         type='submit'
         disabled={pending}
-        className='rounded bg-black px-4 py-2 text-white disabled:opacity-50'
+        className='rounded bg-accent px-4 py-2 text-background disabled:opacity-50'
       >
         {pending ? 'Signing in...' : 'Sign in'}
       </button>

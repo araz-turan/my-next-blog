@@ -30,7 +30,7 @@ export default function PostForm({
           name='title'
           placeholder='Title'
           defaultValue={values.title}
-          className='w-full rounded border p-2'
+          className='w-full rounded border border-line p-2'
         />
         {errors.title && (
           <p className='mt-1 text-sm text-red-600'>{errors.title}</p>
@@ -42,7 +42,7 @@ export default function PostForm({
           name='excerpt'
           placeholder='Short excerpt'
           defaultValue={values.excerpt}
-          className='w-full rounded border p-2'
+          className='w-full rounded border border-line p-2'
         />
         {errors.excerpt && (
           <p className='mt-1 text-sm text-red-600'>{errors.excerpt}</p>
@@ -54,7 +54,7 @@ export default function PostForm({
           name='coverImage'
           placeholder='Cover image URL (optional)'
           defaultValue={values.coverImage}
-          className='w-full rounded border p-2'
+          className='w-full rounded border border-line p-2'
         />
         {errors.coverImage && (
           <p className='mt-1 text-sm text-red-600'>{errors.coverImage}</p>
@@ -67,7 +67,7 @@ export default function PostForm({
           placeholder='Content'
           rows={8}
           defaultValue={values.content}
-          className='w-full rounded border p-2'
+          className='w-full rounded border border-line p-2'
         />
         {errors.content && (
           <p className='mt-1 text-sm text-red-600'>{errors.content}</p>
@@ -77,7 +77,7 @@ export default function PostForm({
       <button
         type='submit'
         disabled={pending}
-        className='rounded bg-black px-4 py-2 text-white hover:bg-gray-800 disabled:opacity-50'
+        className='rounded bg-accent px-4 py-2 text-background disabled:opacity-50'
       >
         {pending ? 'Saving...' : submitLabel}
       </button>

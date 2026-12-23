@@ -16,8 +16,8 @@ export default async function EditPostPage({
   if (!post) notFound();
 
   return (
-    <main className='max-w-2xl mx-auto p-8'>
-      <h1 className='text-4xl font-bold'>Edit Post</h1>
+    <main className='max-w-2xl mx-auto px-6 py-12'>
+      <h1 className='font-display text-5xl uppercase'>Edit Post</h1>
       <PostForm
         action={editPost.bind(null, slug)}
         initial={{
