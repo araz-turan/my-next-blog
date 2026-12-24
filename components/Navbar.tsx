@@ -26,7 +26,10 @@ export default async function Navbar() {
             <button className='text-muted hover:text-accent'>Logout</button>
           </form>
         ) : (
-          <Link href='/login' className='self-center text-muted hover:text-accent'>
+          <Link
+            href='/login'
+            className='self-center text-muted hover:text-accent'
+          >
             Login
           </Link>
         )}
